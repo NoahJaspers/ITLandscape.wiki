@@ -1,5 +1,5 @@
 #  [[Docker]]
-## [[inleiding docker]]
+## [[Docker/Inleiding Docker]]
 ## Installatie-instructies
 ## asiscommando’s 
 ## Dockerfile
