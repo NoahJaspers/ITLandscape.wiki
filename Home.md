@@ -1,1 +1,6 @@
-Welcome to the ITLandscape wiki!
+#  Docker
+## inleiding docker
+## Installatie-instructies
+## asiscommando’s 
+## Dockerfile
+##  Docker Compose
