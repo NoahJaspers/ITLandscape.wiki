@@ -1,4 +1,21 @@
 ## **Inleiding Docker**
-Docker is een software waar gebruikers makkelijk en eigen applicatie kunnen maken en verpakken op een veilige manier. Het helpt developers om een applicatie te maken zonder zorgen te maken over de besturingssystemen en hardware. Met docker kunnen applicaties draaien in container een soort visueel doosje waarin alle bestanden zijn opgenomen in een images. Dit betekent dat een container niet kan draaien zonder een image. Een image is een soort bleuprint voor de container en bevat alles wat nodig is voor de applicatie te runnen. Zodra het image is aangemaakt, kan het worden gedeeld en op verschillende machines worden uitgevoerd zonder dat er extra configuratie of installatie van afhankelijkheden nodig is.
+Docker is een software waar gebruikers makkelijk en eigen applicatie kunnen maken en verpakken op een veilige manier. Het helpt developers om een applicatie te maken zonder zorgen te maken over de besturingssystemen en hardware. Met docker kunnen applicaties draaien in container een soort visueel doosje waarin alle bestanden zijn opgenomen in een images. Dit betekent dat een container niet kan draaien zonder een image. Een image is een soort bleuprint voor de container en bevat alles wat nodig is voor de applicatie te runnen. Zodra het image is aangemaakt, kan het worden gedeeld en op verschillende machines worden uitgevoerd zonder dat er extra configuratie of installatie van afhankelijkheden nodig is. 
 
 ## Installatie- Instructies  
+<img src="https://github.com/user-attachments/assets/f092459e-4d11-4fa1-9416-1f3ba2f9cf33" width="800" height="550">
+
+### Stap 1
+Klik op download docker desktop en daarna op download for Windows  
+
+### Stap 2
+Klik de installatie file open en dan klik je als een shortcut app icon wilt daarna klik op volgende en dan gaat hij docker desktop installeren 
+<img src="https://github.com/user-attachments/assets/34e43192-c763-4fd0-ad7b-b8b8c3083763" width="800" height="550">
+
+## Basis commands 
+één van de basis commands is  docker run -dp 80:80 docker/getting-started 
+<img src="https://github.com/user-attachments/assets/b53929e0-b8b7-45ad-b60c-48a95c69080a" >
+* docker run staat voor een container aant maken op basis van een image 
+* -d staat voor detached mode dit betekent dat word gestart op de achtergrond en zo word te terminal niet bezet gehouden 
+* -p staat voor port mapping dit betekent dat hij poort 80 van de container mapt met de poort80 van de host
+* docker/getting-started word verwezen naar een image getting-started 
+
