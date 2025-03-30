@@ -12,10 +12,25 @@ Klik de installatie file open en dan klik je als een shortcut app icon wilt daar
 <img src="https://github.com/user-attachments/assets/34e43192-c763-4fd0-ad7b-b8b8c3083763" width="800" height="550">
 
 ## Basis commands 
-één van de basis commands is  docker run -dp 80:80 docker/getting-started 
+1. 1 de basis commands is  docker run -dp 80:80 docker/getting-started 
 <img src="https://github.com/user-attachments/assets/b53929e0-b8b7-45ad-b60c-48a95c69080a" >
 * docker run staat voor een container aant maken op basis van een image 
 * -d staat voor detached mode dit betekent dat word gestart op de achtergrond en zo word te terminal niet bezet gehouden 
 * -p staat voor port mapping dit betekent dat hij poort 80 van de container mapt met de poort80 van de host
 * docker/getting-started word verwezen naar een image getting-started 
+2.docker build –t getting-started .
+<img src="" >
+* Dit is voor het aanmaken van image
+* -t is voor de image een naam te geven
+* de . is om te zeggen maak het in de huidige folder 
+3. docker ps
+<img src="" >
+* Hier kan je alle containers zien die actief zijn 
+* Dit is vooral nodig voor de container id te weten 
+* docker ps -all Dit is voor alle containers ook de genen die niet actief zijn
+4. docker stop <container_id>
+
+
+
+
 
