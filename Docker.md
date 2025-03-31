@@ -25,14 +25,17 @@ Klik de installatie file open en dan klik je als een shortcut app icon wilt daar
 
 * docker/getting-started word verwezen naar een image getting-started 
 
-**2.** docker build –t getting-started .
-<img src="" >
+**2.** docker build –t [naam van de image] .
+
+<img src="https://github.com/user-attachments/assets/46f0d40e-dd2c-44ef-a9b0-e57b12a1a38a" width="600" height="400">
+
 * Dit is voor het aanmaken van image
 * -t is voor de image een naam te geven
 * de . is om te zeggen maak het in de huidige folder 
 
 **3.** docker ps
-<img src="" >
+
+<img src="https://github.com/user-attachments/assets/8348709d-c84f-4464-b3bf-8754d7320b1f" >
 
 * Hier kan je alle containers zien die actief zijn 
 
