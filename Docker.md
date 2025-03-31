@@ -4,10 +4,10 @@ Docker is een software waar gebruikers makkelijk en eigen applicatie kunnen make
 ## Installatie- Instructies  
 <img src="https://github.com/user-attachments/assets/f092459e-4d11-4fa1-9416-1f3ba2f9cf33" width="800" height="550">
 
-### Stap 1
+** Stap 1**
 Klik op download docker desktop en daarna op download for Windows  
 
-### Stap 2
+** Stap 2**
 Klik de installatie file open en dan klik je als een shortcut app icon wilt daarna klik op volgende en dan gaat hij docker desktop installeren 
 <img src="https://github.com/user-attachments/assets/34e43192-c763-4fd0-ad7b-b8b8c3083763" width="800" height="550">
 
