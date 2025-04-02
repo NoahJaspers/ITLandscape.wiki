@@ -67,6 +67,62 @@ Klik de installatie file open en dan klik je als een shortcut app icon wilt daar
 
 ## Dockerfile
 
+Een dockerfile is een script van instructies voor een image te maken.
+
+De volgende instructies zitten er in 
+
+<img src="https://github.com/user-attachments/assets/a74cf45b-1c33-4ab2-823f-4a9648b45d05" >
+
+* FROM node:18: is de basis image met versie 18
+
+* WORDKIR /app: Dit betekent dat alle commandos in de app map word  uitgevoerd 
+
+* COPY package.json: Dit kopieert het bestand van je computer naar de container
+
+* RUN nmp install: Dit installeert Node.js
+
+*COPY . .: Kopieert alles uit de huidige map naar de huidige workdir in de container
+
+- De eerst . is je lokale map
+
+- De tweede . is de bestemming in de container dit is de workdir
+
+* CMD ["node", "server.js"]: Dit commando zegt start de container en voer node, server.js uit
+
+## DockerCompose
+Dit is een tool waar meerdere containers tegelijk kunnen beheren en opzetten met file en dat is de docker-compose.yml. Je kunt applicaties bouwen met meerdere diensten  zoals een database en een backend. Het word meestal gebruikt voor te ontwikkelen en testen omdat het proces van het beheren van verschillende containers
+makkelijker is. Je moet nu ook niet meer via de commands werken zoals docker run allen service en instellingen zitten al in de docker-compose file. Om deze file te starten doe je het commando docker compose up.
+
+Een Docker-compose.yml file
+
+<img src="https://github.com/user-attachments/assets/5a516b77-70d2-4f7c-b19c-617ec710e4ab" >
+
+* image: node:18-alpine: Gebruikt de node.js 18 alpine image 
+
+*command: sh -c "yarn install && yarn run dev": Dit zorgt ervoor dat hij yarn installeert en daarna de ontwikkelomgeving opstart 
+
+* Ports 3000:3000: Dit betekent dat het runt op poort 3000 
+
+* working_dir: /app: Dit betekent dat app de werkfolder is 
+
+* volumes: ./:/app: Dit betekent dat wijzigingen die je lokaal maakt in je project meteen zichtbaar zijn in de container.
+
+* environment: Hier worden de variabelen gedefinieerd die de applicatie heelpen om verbinding te maken met de sql db
+> MYSQL_HOST: Dit geeft aan date de database zich bevind in de mysql container 
+
+> MYSQL_USER, MYSQL_PASSWORD, MYSQL_DB: Dit is voor de login van de databse
+
+* image: mysql:8.0: Dit is de image dat word gebruikt 
+
+* volumes: - todo-mysql-data: **volume** zorgt ervoor dat de data in de container een opslag heeft. **todo-mysql-data** is de naam van de volume. 
+
+Dus hier word een applicatie aangemaakt met een database aan 
+
+
+
+
+
+
 
 
 
