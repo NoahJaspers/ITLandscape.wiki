@@ -1,10 +1,9 @@
 ## Inleiding Drupal
 
-Ik heb voor Drupal gekozen omdat ik het qua uiterlijk het meest gebruiksvriendelijk vind. Het design vind ik ook gewoon heel mooi. Je kan er direct aan beginnen hiermee bedoel ik dat iedereen dit kan. Het is ook perfect voor iets grotere bedrijven.
+Ik heb voor Drupal gekozen omdat ik het qua uiterlijk het meest gebruiksvriendelijk vind. Het design vind ik ook gewoon heel mooi. Je kan er direct aan beginnen, hiermee bedoel ik dat iedereen dit kan. Het is ook perfect voor iets grotere bedrijven.
 
-Belangerijke concepten van Drupal is dat ze php gebruiken , voor database ook Mysql en Mariadb .
-Er zijn veel populaire websites die door drupal zijn gemaakt zoals [www.nasa.gov](https://www.nasa.gov/) of [The Wite House ](www.whitehouse.gov) ook [Harvard University ](www.harvard.edu). De editors van drupal heb je er wel veel van: WYSIWYG (What You See Is What You Get), Admin Interface (Back-end Editor), Layout Builder, Plain Text Editor
-
+Belangrijke concepten van Drupal zijn dat ze PHP gebruiken, voor de database ook MySQL en MariaDB.
+Er zijn veel populaire websites die door Drupal zijn gemaakt, zoals [www.nasa.gov](https://www.nasa.gov/), [The White House](https://www.whitehouse.gov/) en [Harvard University](https://www.harvard.edu/). De editors van Drupal heb je er wel veel van: WYSIWYG (What You See Is What You Get), Admin Interface (Back-end Editor), Layout Builder, Plain Text Editor. Daarnaast is Drupal ook open source en heeft het een krachtig systeem voor gebruikersbeheer, wat ideaal kan zijn voor complexe websites waar je verschillende rollen en rechten kunt instellen. Je kunt dus bepalen wie toegang heeft tot verschillende functionaliteiten. Drupal biedt ook API's aan die je kunt gebruiken voor je website. Als laatste is de community van Drupal heel actief, dus als je iets niet snapt of bij iets vastzit, moet je het maar even opzoeken en krijg je genoeg pagina's met hulp van andere mensen die ook met Drupal bezig zijn.
 ## Opstart instructies voor Drupal op docker 
 
 **1.** Stap 1 
