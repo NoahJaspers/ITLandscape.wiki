@@ -1,5 +1,7 @@
+<img src="https://github.com/user-attachments/assets/60c03de8-792d-4523-b158-e5124296c128" >
+
 ## **Inleiding Docker**
-Docker is een software waar gebruikers makkelijk en eigen applicatie kunnen maken en verpakken op een veilige manier. Het helpt developers om een applicatie te maken zonder zorgen te maken over de besturingssystemen en hardware. Met docker kunnen applicaties draaien in container een soort visueel doosje waarin alle bestanden zijn opgenomen in een images. Dit betekent dat een container niet kan draaien zonder een image. Een image is een soort bleuprint voor de container en bevat alles wat nodig is voor de applicatie te runnen. Zodra het image is aangemaakt, kan het worden gedeeld en op verschillende machines worden uitgevoerd zonder dat er extra configuratie of installatie van afhankelijkheden nodig is. 
+Docker is een software waar gebruikers makkelijk en eigen applicatie kunnen maken en verpakken op een veilige manier. Het helpt developers om een applicatie te maken zonder zich zorgen te maken over de besturingssystemen en hardware. Met Docker kunnen applicaties draaien in containers, een soort visueel doosje waarin alle bestanden zijn opgenomen in een image. Dit betekent dat een container niet kan draaien zonder een image. Een image is een soort blueprint voor de container en bevat alles wat nodig is voor de applicatie te runnen. Zodra het image is aangemaakt, kan het worden gedeeld en op verschillende machines worden uitgevoerd zonder dat er extra configuratie of installatie van afhankelijkheden nodig is. Dit zorgt ook voor stabiliteit, veiligheid en flexibiliteit. Dit maakt het niet alleen makkelijker voor developers, maar ook voor bedrijven om hun software sneller en makkelijker te deployen. Daarnaast zorgt Docker ervoor dat verschillende applicaties op dezelfde machine kunnen runnen zonder elkaar te storen, omdat elke container zijn eigen omgeving heeft. Dit maakt het ook veiliger omdat bugs in één container geen invloed hebben op elkaar. Ook is het handig om Docker Hub te gebruiken, daar staan al kant-en-klare images klaar voor jou. Zo gaat het developen en testen van de applicaties nog sneller gaan.
 
 ## Installatie- Instructies  
 <img src="https://github.com/user-attachments/assets/f092459e-4d11-4fa1-9416-1f3ba2f9cf33" width="800" height="550">
@@ -15,16 +17,16 @@ Klik de installatie file open en dan klik je als een shortcut app icon wilt daar
 <img src="https://github.com/user-attachments/assets/34e43192-c763-4fd0-ad7b-b8b8c3083763" width="800" height="550">
 
 ## Basis commands 
-**1.** Als je met de commands wilt beginnen moet je eerst navigeren naar de dockerfile in je VS code dit doe je met "cd"
+**1. Als je met de commands wilt beginnen moet je eerst navigeren naar de dockerfile in je VS code dit doe je met "cd"**
 
 <img src="https://github.com/user-attachments/assets/325abe14-40a3-4ece-ae74-a264991ab983" >
 
-**2.** Voor de zekerheid kan je altijd eerst inloggen op docker met docker login –u <username>
+**2. Voor de zekerheid kan je altijd eerst inloggen op docker met docker login –u <username>**
 
 <img src="https://github.com/user-attachments/assets/ee96327f-6026-490a-81b8-68b371430e5a" >
 * Voor dan je wachtwoord in 
 
-**3.** de basis commands zijn docker run -dp 80:80 docker/getting-started 
+**3. de basis commands zijn docker run -dp 80:80 docker/getting-started**
 <img src="https://github.com/user-attachments/assets/b53929e0-b8b7-45ad-b60c-48a95c69080a" >
 
 * docker run staat voor een container aant maken op basis van een image 
@@ -35,7 +37,7 @@ Klik de installatie file open en dan klik je als een shortcut app icon wilt daar
 
 * docker/getting-started word verwezen naar een image getting-started 
 
-**4.** docker build –t [naam van de image] .
+**4.docker build –t [naam van de image]**
 
 <img src="https://github.com/user-attachments/assets/46f0d40e-dd2c-44ef-a9b0-e57b12a1a38a" width="600" height="400">
 
@@ -43,7 +45,7 @@ Klik de installatie file open en dan klik je als een shortcut app icon wilt daar
 * -t is voor de image een naam te geven
 * de . is om te zeggen maak het in de huidige folder 
 
-**5.** docker ps
+**5. docker ps**
 
 <img src="https://github.com/user-attachments/assets/8348709d-c84f-4464-b3bf-8754d7320b1f" >
 
@@ -53,17 +55,31 @@ Klik de installatie file open en dan klik je als een shortcut app icon wilt daar
 
 * docker ps -all Dit is voor alle containers ook de genen die niet actief zijn
 
-**6.** docker stop <container_id>
+**6. docker stop <container_id>**
 
 <img src="https://github.com/user-attachments/assets/44561abc-b5a0-486f-a4d5-4a71f06ea420" >
 
 * Deze command zet de container op stop dit betekent dat de container niet meer actief is 
 
-**7.** Docker rm <container_id>
+**7. Docker rm <container_id>**
 
 <img src="https://github.com/user-attachments/assets/82cd492a-8ddb-4233-80be-5c5466052578" >
 
 * Deze verwijderd hem helemaal 
+
+**8. Docker --version**
+
+<img src="https://github.com/user-attachments/assets/16006197-742e-471b-a26f-92455720897f" >
+
+* Haalt de versie van je docker op 
+
+**9. docker run <image-naam>**
+
+<img src="https://github.com/user-attachments/assets/cb6bb129-f656-4b68-a3ab-eb773e00c608" >
+
+**10.docker logs <container-id>**
+
+<img src="https://github.com/user-attachments/assets/35be3c9a-652a-46bc-8325-3ee75eb47360" >
 
 ## Dockerfile
 
@@ -90,8 +106,7 @@ De volgende instructies zitten er in
 * CMD ["node", "server.js"]: Dit commando zegt start de container en voer node, server.js uit
 
 ## DockerCompose
-Dit is een tool waar meerdere containers tegelijk kunnen beheren en opzetten met file en dat is de docker-compose.yml. Je kunt applicaties bouwen met meerdere diensten  zoals een database en een backend. Het word meestal gebruikt voor te ontwikkelen en testen omdat het proces van het beheren van verschillende containers
-makkelijker is. Je moet nu ook niet meer via de commands werken zoals docker run allen service en instellingen zitten al in de docker-compose file. Om deze file te starten doe je het commando docker compose up.
+Dit is een tool waar meerdere containers tegelijk kunnen beheren en opzetten met file en dat is de docker-compose.yml. Je kunt applicaties bouwen met meerdere diensten zoals een database en een backend. Het wordt meestal gebruikt voor te ontwikkelen en testen omdat het proces van het beheren van verschillende containers makkelijker is. Je moet nu ook niet meer via de commands werken zoals docker run, alle services en instellingen zitten al in de docker-compose file. Om deze file te starten doe je het commando docker compose up. Met compose hoef je ook maar één file te maken waarin je alles zet wat je app nodig heeft zoals poorten, netwerken en de image die hij moet starten. Hierdoor is het makkelijker om je project klaar te zetten en andere developers kunnen juist dezelfde docker-compose.yml file gebruiken zonder iets aan te passen. Je kan ook makkelijk containers stoppen met docker compose down, zo is je hele container offline. Docker compose maakt het ook heel makkelijk om moeilijkere apps te testen zonder dat je alle containers zelf moet opstarten of linken.
 
 Een Docker-compose.yml file
 
