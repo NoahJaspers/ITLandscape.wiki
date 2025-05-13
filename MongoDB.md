@@ -66,6 +66,48 @@ Command: docker run -d --name mongodb -p 27017:27017 -v mongodbdata:/data/db mon
 
 */data/db is de folder waar nu alles word in opgeslagen
 
+# Authenticatie inschakelen in MongoDB
+
+Voor een login te maken op je container moet je wel de ouder container stopen verwijden en een nieuwe aanmaken met deze command:**docker run -d --name mongodb-secure -p 27017:27017 -e MONGO_INITDB_ROOT_USERNAME=user-e MONGO_INITDB_ROOT_PASSWORD=password mongo**
+
+<img src="https://github.com/user-attachments/assets/f35ab116-9531-4744-b0bd-4fe964ed80dc">
+
+* Je moet dan wel de user en password veranderen hoe dat jij het wilt
+
+# MangoDB compass 
+
+Met MongoDB Compass kan je makkelijk en visueel je database beheren. In dit deeltje leg ik het stappen plan uit
+
+**Stap 1. Download en installeer MongoDB Compass**
+
+* Dowload MongoDB via deze link: https://www.mongodb.com/try/download/compass
+
+**Stap 2. Start Compass en maak je connectie met de databank**
+
+* Open MongoDB Compass en klik op New Connection 
+
+* Je ziet dit scherm nu normaal
+
+<img src="https://github.com/user-attachments/assets/93268d39-3a4d-4cb9-b84a-f8af82edc34c">
+
+**Stap 3. Vul de connection string correct in **
+
+* Zonder login: mongodb://localhost:27017
+
+* Met login: mongodb://admin:secret@localhost:27017
+
+admin is de gebruikersnaam en secret is je password
+
+**Stap 4. Connect
+
+* Klik op connect 
+
+* Als alles goed is ingesteld,zie je nu je database in de GUI
+
+
+
+
+
 
 
 
