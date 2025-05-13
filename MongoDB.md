@@ -8,7 +8,7 @@ De database wordt vaak gebruikt voor de snelheid, flexibiliteit en schaalbaarhei
 
 # Instalatie MongoDB via Docker
 
-**Stap 1. Zorg dat je de Docker desktop hebt geïnstalleerd**
+**Stap 1. Zorg dat je Docker Desktop hebt geïnstalleerd**
 
 Heb je dit nog niet? Ga dan terug naar het begin van de Docker wiki en volg daar de stappen voor de installatie van Docker Desktop.
 
@@ -19,7 +19,7 @@ Bijvoorbeeld: https://hub.docker.com/_/mongo
 
 **Stap 3. Download en start de MongoDB container**
 
-Gebruik bevoordeeld commando om de MongoDB container te downloaden en te starten:
+Gebruik bijvoorbeeld dit commando om de MongoDB container te downloaden en te starten:
 
 docker run -d --name mongodb -p 27017:27017 mongo
 
@@ -39,7 +39,7 @@ Command: docker stop mongodb
 
 <img src="https://github.com/user-attachments/assets/b5dd419d-2cca-4447-8dec-7d8a7df37a71">
 
-Stopt de actieve mongodb conatainer 
+Stopt de actieve MongoDB container.
 
 **Stap 5. Container terug opstarten**
 
@@ -51,24 +51,24 @@ Stopt de actieve mongodb conatainer
 
 # Gebruik van Docker volumes voor data die blijft 
 
-**Als je je MongoDb verwijdert zonder je volumes verlies je al je data. Maar je kan via volumes die data bijhouden en dat doe je zo.**
+**Als je je MongoDB verwijdert zonder je volumes, verlies je al je data. Maar je kan via volumes die data bijhouden en dat doe je zo.**
 
 command: docker volume create mongodbdate
 
 <img src="https://github.com/user-attachments/assets/ec313b9f-b2ea-4af5-abe7-982de13f07ef">
 
-Hier zie je hoe je een volume aanmaakt met de naar mongodbdata
+Hier zie je hoe je een volume aanmaakt met de naam mongodbdata
 
-**Alle data die de MongoDb krijgt word opgeslagen in de workmap /data/db**
+**Alle data die de MongoDB krijgt wordt opgeslagen in de map /data/db**
 
 Command: docker run -d --name mongodb -p 27017:27017 -v mongodbdata:/data/db mongo
 <img src="https://github.com/user-attachments/assets/03eccf4c-0913-4335-9f8a-ece54b0c469d">
 
-*/data/db is de folder waar nu alles word in opgeslagen
+* /data/db is de folder waar nu alles word in opgeslagen
 
 # Authenticatie inschakelen in MongoDB
 
-Voor een login te maken op je container moet je wel de ouder container stopen verwijden en een nieuwe aanmaken met deze command:**docker run -d --name mongodb-secure -p 27017:27017 -e MONGO_INITDB_ROOT_USERNAME=user-e MONGO_INITDB_ROOT_PASSWORD=password mongo**
+Voor een login te maken op je container moet je wel de oude container stoppen, verwijderen en een nieuwe aanmaken met dit commando: **docker run -d --name mongodb-secure -p 27017:27017 -e MONGO_INITDB_ROOT_USERNAME=user-e MONGO_INITDB_ROOT_PASSWORD=password mongo**
 
 <img src="https://github.com/user-attachments/assets/f35ab116-9531-4744-b0bd-4fe964ed80dc">
 
@@ -76,7 +76,7 @@ Voor een login te maken op je container moet je wel de ouder container stopen ve
 
 # MangoDB compass 
 
-Met MongoDB Compass kan je makkelijk en visueel je database beheren. In dit deeltje leg ik het stappen plan uit
+Met MongoDB Compass kan je makkelijk en visueel je database beheren. In dit deeltje leg ik het stappenplan uit.
 
 **Stap 1. Download en installeer MongoDB Compass**
 
