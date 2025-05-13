@@ -6,3 +6,23 @@ MongoDB is een database waar je zeer makkelijk en snel je data kan vinden en ops
 
 De database wordt vaak gebruikt voor de snelheid, flexibiliteit en schaalbaarheid, bijvoorbeeld bij webapplicaties waar de gebruikers veel data opslaan of ophalen. Omdat MongoDB super goed werkt met grote hoeveelheden ongestructureerde data wordt het dus vaak gebruikt bij sociale media apps. Een andere toepassing is tijdelijke data opslaan die snel beschikbaar moet zijn.
 
+# Instalatie MongoDB via Docker
+
+**Stap 1. Zorg dat je de Docker desktop hebt geïnstalleerd**
+
+Heb je dit nog niet? Ga dan terug naar het begin van de Docker wiki en volg daar de stappen voor de installatie van Docker Desktop.
+
+**Stap 2. Zoek je MongoDB image**
+
+Je kan veel kant-en-klare MongoDB images vinden via Docker Hub.
+Bijvoorbeeld: https://hub.docker.com/_/mongo
+
+**Stap 3. Download en start de MongoDB container**
+
+Gebruik bevoordeeld commando om de MongoDB container te downloaden en te starten:
+
+docker run -d --name mongodb -p 27017:27017 mongo
+
+
+
+
