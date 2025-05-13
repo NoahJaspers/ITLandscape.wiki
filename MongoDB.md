@@ -90,7 +90,7 @@ Met MongoDB Compass kan je makkelijk en visueel je database beheren. In dit deel
 
 <img src="https://github.com/user-attachments/assets/93268d39-3a4d-4cb9-b84a-f8af82edc34c">
 
-**Stap 3. Vul de connection string correct in **
+**Stap 3. Vul de connection string correct in**
 
 * Zonder login: mongodb://localhost:27017
 
@@ -98,7 +98,7 @@ Met MongoDB Compass kan je makkelijk en visueel je database beheren. In dit deel
 
 admin is de gebruikersnaam en secret is je password
 
-**Stap 4. Connect
+**Stap 4. Connect**
 
 * Klik op connect 
 
