@@ -22,7 +22,19 @@ Daarna maak je een nieuwe folder zoals dit
 
 Open de je Visual studio code en maak een docker-compose.yml file zoals dit 
 
-<img src="https://github.com/user-attachments/assets/901b4d48-824f-4498-a0b1-7a4590b514be" >
+<img src="https://github.com/user-attachments/assets/901b4d48-824f-4498-a0b1-7a4590b514be" >Maar hier een beetje mmeer uitleg over 
+
+* image: drupal:9:  Dit is een drupal image
+
+* Port 8080:80 : nu staat die actief op poort 8080 van je localhost 
+
+* Volumes: dat alle data naar daar word geschreven
+
+* environment: variable voor je sql server zoals wachtwoord en username
+
+* Networks: zo kan hij babbelen met de database 
+
+En dit is juist hetzelfde voor de db(mysal)
 
 **4.** Stap 4
 
