@@ -1,3 +1,3 @@
-# Inleiding CI/CD 
-## Wat is CI/CD 
+# 1. Inleiding CI/CD 
+## 1.2 Wat is CI/CD 
 CI: contininuoas Intergration. CI zorgt er ook voor dat iedereen zijn code op één plek samenbrengt dat die code direct gecontroleerd wordt. Daardoor weet je meteen of iets werkt of niet, nog voordat andere developers problemen konden veroorzaken. Dit vermijdt die last-minute bug paniek of van die rare issues die pas omhoog komen als de applicatie al gepubliceerd is. Dus elke keer dat je pusht, wordt er automatisch een build gestart en draaien er test zoals unit testen of integratietests. Unit test checken kleine stukje code, bijvoorbeeld een functie of methode en kijken precies doet wat je verwacht. Intergratietests gaan al een stap verder. Die kijken of verschillende onderdelen van je applicatie goed samenwerken 
