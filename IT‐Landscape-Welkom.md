@@ -28,9 +28,9 @@ De OG van de CMS-wereld. Drupal is niet de makkelijkst om mee te beginnen maar a
 Drupal is niet echt een WYSIWYG (What You See Is What You Get) op zich, maar het heeft wel WYSIWYG-editors ingebouwd waarmee je makkelijk content kunt maken zonder code te typen. Dus je ziet tijdens het schrijven al hoe je pagina eruit komt te zien, wat het leven van contentmakers een stuk chill maakt.
 
 In dit onderdeel leer je:
-*
-*
-*
+* Een inleiding van drupal met voordelen [Klik hier voor de inleiding](CMS-Drupal#Inleiding-Drupal)
+* DE installatie instructies
+* hoe je met docker een cv kunt maekn
  
 
                         
