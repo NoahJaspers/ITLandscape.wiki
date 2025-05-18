@@ -29,7 +29,7 @@ Drupal is niet echt een WYSIWYG (What You See Is What You Get) op zich, maar het
 
 In dit onderdeel leer je:
 * Een inleiding van drupal met voordelen [Klik hier voor de inleiding](CMS-Drupal#Inleiding-Drupal)
-* DE installatie instructies
+* DE installatie instructies [Klik hier voor de installatie intructies](CMS-Drupal#Opstart-instructies-voor-Drupal-op-docker)
 * hoe je met docker een cv kunt maekn
  
 
