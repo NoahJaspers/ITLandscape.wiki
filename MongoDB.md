@@ -51,7 +51,7 @@ Stopt de actieve MongoDB container.
 
 <img src="https://github.com/user-attachments/assets/f781ca21-895f-46a8-be4e-e37a9df2aefc">
 
-# Gebruik van Docker volumes voor data die blijft 
+# Gebruik van Docker volumes 
 
 **Als je je MongoDB verwijdert zonder je volumes, verlies je al je data. Maar je kan via volumes die data bijhouden en dat doe je zo.**
 
