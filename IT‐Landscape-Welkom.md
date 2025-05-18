@@ -4,7 +4,9 @@ Welkom bij de beste wiki van Noah. De place to be om iets bij te leren. Ook al b
 
 ## Docker
 
-<img src="https://github.com/user-attachments/assets/8ee0ace8-6f13-4ee9-853d-42ca0c8707c6">
+[<img src="https://github.com/user-attachments/assets/8ee0ace8-6f13-4ee9-853d-42ca0c8707c6">](docker)
+
+Klik op de image voor naar de docker page te gaan
 
 De ultieme tool voor alle develpors. Geen meer "het werkt niet op mijn computer" maar gewoon **build, ship en run**. Met Docker leer je hoe je applicaties verpakt in containers zodat ze overal werken.
 
