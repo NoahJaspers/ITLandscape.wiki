@@ -13,7 +13,7 @@ In dit onderdeel leer je:
 * Installatie-instructies. [klik hier voor de instructies installatie](docker#Installatie-instructies)
 * Basiscommando’s voor in de terminal. [klik hier voor de basiscommando's](docker#Basis-commands)
 * Wat is een dockerfile. [Klik hier voor de info van dockerfile](docker#Dockerfile)
-* wat is Docker-Compose
+* wat is Docker-Compose [Klik hier voor de info van Docker-Compose](docker#DockerCompose)
                         
 
 
