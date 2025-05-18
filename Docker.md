@@ -123,9 +123,9 @@ Een Docker-compose.yml file
 * volumes: ./:/app: Dit betekent dat wijzigingen die je lokaal maakt in je project meteen zichtbaar zijn in de container.
 
 * environment: Hier worden de variabelen gedefinieerd die de applicatie heelpen om verbinding te maken met de sql db
-> MYSQL_HOST: Dit geeft aan date de database zich bevind in de mysql container 
+  * MYSQL_HOST: Dit geeft aan date de database zich bevind in de mysql container 
 
-> MYSQL_USER, MYSQL_PASSWORD, MYSQL_DB: Dit is voor de login van de databse
+  * MYSQL_USER, MYSQL_PASSWORD, MYSQL_DB: Dit is voor de login van de databse
 
 * image: mysql:8.0: Dit is de image dat word gebruikt 
 
