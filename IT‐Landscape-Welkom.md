@@ -21,6 +21,18 @@ In dit onderdeel leer je:
 
 [<img src="https://github.com/user-attachments/assets/e465cbb9-7e5a-4566-8410-2aa6733aabca">](CMS-Drupal)
 
+Klik op de image voor naar de drupal page te gaan
+
+De OG van de CMS-wereld. Drupal is niet de makkelijkst om mee te beginnen maar als je nu een basic website wilt maken of een grote en complexe website met 1000 rollen en custom contenttypes dan ben je bij het juiste adres drupal kan ze alle 2.
+
+Drupal is niet echt een WYSIWYG (What You See Is What You Get) op zich, maar het heeft wel WYSIWYG-editors ingebouwd waarmee je makkelijk content kunt maken zonder code te typen. Dus je ziet tijdens het schrijven al hoe je pagina eruit komt te zien, wat het leven van contentmakers een stuk chill maakt.
+
+In dit onderdeel leer je:
+*
+*
+*
+ 
+
                         
 
 
