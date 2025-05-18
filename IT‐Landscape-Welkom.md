@@ -11,7 +11,7 @@ De ultieme tool voor alle develpors. Geen meer "het werkt niet op mijn computer"
 In dit onderdeel leer je:
 * Wat docker is en waarom het zo goed is [klik hier voor inleiding docker](docker#inleiding-docker)
 * Installatie-instructies. [klik hier voor de instructies installatie](docker#Installatie-instructies)
-* Basiscommando’s voor in de terminal. [klik hier voor de basiscommando's](docker#basiscommando's)
+* Basiscommando’s voor in de terminal. [klik hier voor de basiscommando's](Basis-commands)
 * Wat is een dockerfile
 * wat is Docker-Compose
                         
