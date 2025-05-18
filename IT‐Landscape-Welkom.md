@@ -44,7 +44,7 @@ In dit onderdeel leer je:
 * Praktische toepassingen [Klik hier voor de praktische toepassingen](MongoDB#Praktische-toepassingen)
 * Instalatie stappen via Docker [Klik hier voor de Instalatie stappen](MongoDB#Instalatie-MongoDB-via-Docker)
 * Gebruik van Docker volumes [Klik hier voor meer te weten over volumes](MongoDB#Gebruik-van-Docker-volumes)
-* Hoe zet ik authenticatie aan [Klik hier om te zien hoe je Authenticatie inschakeld](MongoDB#Authenticatie-inschakelen-in MongoDB)
+* Hoe zet ik authenticatie aan [Klik hier om te zien hoe je Authenticatie inschakeld](MongoDB#Authenticatie-inschakelen-in-MongoDB)
 * Hoe beheer je zo een database [Klik hier voor meer te weten over MongoDB compass](MongoDB#MongoDB-compass)
 
 
