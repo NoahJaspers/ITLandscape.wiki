@@ -4,7 +4,7 @@
 Docker is een software waar gebruikers makkelijk en eigen applicatie kunnen maken en verpakken op een veilige manier. Het helpt developers om een applicatie te maken zonder zich zorgen te maken over de besturingssystemen en hardware. Met Docker kunnen applicaties draaien in containers, een soort visueel doosje waarin alle bestanden zijn opgenomen in een image. Dit betekent dat een container niet kan draaien zonder een image. Een image is een soort blueprint voor de container en bevat alles wat nodig is voor de applicatie te runnen. Zodra het image is aangemaakt, kan het worden gedeeld en op verschillende machines worden uitgevoerd zonder dat er extra configuratie of installatie van afhankelijkheden nodig is. Dit zorgt ook voor stabiliteit, veiligheid en flexibiliteit. Dit maakt het niet alleen makkelijker voor developers, maar ook voor bedrijven om hun software sneller en makkelijker te deployen. Daarnaast zorgt Docker ervoor dat verschillende applicaties op dezelfde machine kunnen runnen zonder elkaar te storen, omdat elke container zijn eigen omgeving heeft. Dit maakt het ook veiliger omdat bugs in één container geen invloed hebben op elkaar. Ook is het handig om Docker Hub te gebruiken, daar staan al kant-en-klare images klaar voor jou. Zo gaat het developen en testen van de applicaties nog sneller gaan.
 
 ## Installatie-Instructies  
-<img src="https://github.com/user-attachments/assets/f092459e-4d11-4fa1-9416-1f3ba2f9cf33" width="800" height="550">
+<img src="https://github.com/user-attachments/assets/f092459e-4d11-4fa1-9416-1f3ba2f9cf33" >
 
 **Stap 1** 
 
