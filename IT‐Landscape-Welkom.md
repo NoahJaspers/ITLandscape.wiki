@@ -31,6 +31,24 @@ In dit onderdeel leer je:
 * Een inleiding van drupal met voordelen [Klik hier voor de inleiding](CMS-Drupal#Inleiding-Drupal)
 * DE installatie instructies [Klik hier voor de installatie intructies](CMS-Drupal#Opstart-instructies-voor-Drupal-op-docker)
 * hoe je met docker een cv kunt maeken [Klik hier voor de tutorial](CMS-Drupal#Cv-maken)
+
+## MongoDB
+[<img src="https://github.com/user-attachments/assets/1e913f9d-f9a8-4e1e-b3ed-e360c8953d7f">](MongoDB)
+
+Klik op de image voor naar de mongoDB page te gaan
+
+MongoDB is een moderne noSQL-database die data opslaat in een JSON-achtige string maar zij noemen het BSON. In tegenstelling van SQl-database werkt MongoDB zonde vaste tabellen kolommen. Dit maakt het ideaal voor data die rap moet veranderd worden. Of je nu een kleine app bouwwy of een grote service met veel gebruikers, MonngoDB kan dit allemaal aan 
+
+In dit onderdeel leer je:
+* Inleiding over MongoDB  [Klik hier voor de inleiding](MongoDB#Inleiding-MongoDB)
+* Praktische toepassingen [Klik hier voor de praktische toepassingen](MongoDB#Praktische-toepassingen)
+* Instalatie stappen via Docker [Klik hier voor de Instalatie stappen](MongoDB#Instalatie-MongoDB-via-Docker)
+* Gebruik van Docker volumes [Klik hier voor meer te weten over volumes](MongoDB#Gebruik-van-Docker-volumes)
+* Hoe zet ik authenticatie aan [Klik hier om te zien hoe je Authenticatie inschakeld](MongoDB#Authenticatie-inschakelen-in MongoDB)
+* Hoe beheer je zo een database [Klik hier voor meer te weten over MongoDB compass](MongoDB#MongoDB-compass)
+
+
+
  
 
                         
