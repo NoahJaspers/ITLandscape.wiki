@@ -1,1 +1,21 @@
-dd
+# Welkom bij mijn wiki voor IT-Landscape
+
+Welkom bij de beste wiki van Noah. De place to be om iets bij te leren. Ook al ben je en iets oudere senior develpor en run je al een paar containers of heb je net je eerste lijn code geschreven. In deze wiki gaan we specialiseren in de verschiilende softwars/tools.
+
+## Docker
+
+<img src="https://github.com/user-attachments/assets/8ee0ace8-6f13-4ee9-853d-42ca0c8707c6">
+
+De ultieme tool voor alle develpors. Geen meer "het werkt niet op mijn computer" maar gewoon **build, ship en run**. Met Docker leer je hoe je applicaties verpakt in containers zodat ze overal werken.
+
+In dit onderdeel leer je:
+* Wat docker is en waarom het zo goed is 
+* Installatie-instructies
+* Hoe je containers bouwt, runt en beheert
+* Basiscommando’s voor in de terminal
+* Wat is een dockerfile
+* wat is Docker-Compose
+                        
+
+
+ 
