@@ -16,6 +16,11 @@ In dit onderdeel leer je:
 * Basiscommando’s voor in de terminal. [klik hier voor de basiscommando's](docker#Basis-commands)
 * Wat is een dockerfile. [Klik hier voor de info van dockerfile](docker#Dockerfile)
 * wat is Docker-Compose [Klik hier voor de info van Docker-Compose](docker#DockerCompose)
+
+## Drupal
+
+[<img src="https://github.com/user-attachments/assets/d30fa996-ec47-4859-9f4e-07a930abee16"](CMS-Drupal)
+
                         
 
 
