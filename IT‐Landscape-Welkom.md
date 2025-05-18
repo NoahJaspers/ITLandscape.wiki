@@ -12,7 +12,7 @@ In dit onderdeel leer je:
 * Wat docker is en waarom het zo goed is [klik hier voor inleiding docker](docker#inleiding-docker)
 * Installatie-instructies. [klik hier voor de instructies installatie](docker#Installatie-instructies)
 * Basiscommando’s voor in de terminal. [klik hier voor de basiscommando's](docker#Basis-commands)
-* Wat is een dockerfile
+* Wat is een dockerfile. [Klik hier voor de info van dockerfile](docker#Dockerfile)
 * wat is Docker-Compose
                         
 
