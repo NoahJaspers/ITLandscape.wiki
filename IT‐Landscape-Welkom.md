@@ -19,7 +19,7 @@ In dit onderdeel leer je:
 
 ## Drupal
 
-[<img src="https://github.com/user-attachments/assets/d30fa996-ec47-4859-9f4e-07a930abee16"](CMS-Drupal)
+[<img src="https://github.com/user-attachments/assets/e465cbb9-7e5a-4566-8410-2aa6733aabca">](CMS-Drupal)
 
                         
 
