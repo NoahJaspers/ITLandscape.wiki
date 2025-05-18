@@ -9,9 +9,8 @@ Welkom bij de beste wiki van Noah. De place to be om iets bij te leren. Ook al b
 De ultieme tool voor alle develpors. Geen meer "het werkt niet op mijn computer" maar gewoon **build, ship en run**. Met Docker leer je hoe je applicaties verpakt in containers zodat ze overal werken.
 
 In dit onderdeel leer je:
-* Wat docker is en waarom het zo goed is 
+* Wat docker is en waarom het zo goed is  [klik hier voor inleiding docker](docker)
 * Installatie-instructies
-* Hoe je containers bouwt, runt en beheert
 * Basiscommando’s voor in de terminal
 * Wat is een dockerfile
 * wat is Docker-Compose
