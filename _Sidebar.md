@@ -20,6 +20,6 @@
   * [🔐 Authenticatie](MongoDB#authenticatie-inschakelen-in-mongodb)
   * [🧭 MongoDB Compass](MongoDB#mongodb-compass)
 
-* [🚀 CI/CD](CI-CD.md)
-  * [📘 Inleiding CI/CD](CI-CD.md#inleiding-cicd)
-  * [🎯 Voordelen](CI-CD.md#voordelen)
+* [🚀 CI/CD](CI-CD)
+  * [📘 Inleiding CI/CD](CI-CD#inleiding-cicd)
+  * [🎯 Voordelen](CI-CD#voordelen)
