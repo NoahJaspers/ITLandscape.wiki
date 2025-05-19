@@ -23,3 +23,4 @@
 * [🚀 CI/CD](CI-CD)
   * [📘 Inleiding CI/CD](CI-CD#inleiding-cicd)
   * [🎯 Voordelen](CI-CD#voordelen)
+  * [CI continuous integration](CI-CD#CI:-Continuous-Integration)
