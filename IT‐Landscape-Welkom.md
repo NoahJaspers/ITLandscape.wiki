@@ -51,6 +51,13 @@ In dit onderdeel leer je:
 [<img src="https://github.com/user-attachments/assets/fd088a1f-fc53-4bb1-8352-81596a43284b">](CI-CD)
 Klik op de image voor naar de CI/CD page te gaan
 
+CI/CD: staat voor Continuous Intergration en Continuous Deployment het is een goeien aanpak om software sneller, betrouwbaarder en consisnter te bouwen. In de plaats van handmatig code te testen en live te zetten automatiseer je deze stappen en kunnen ontwikkelaars zich focussen voor meer betere releases en nieuwe features. CI/CD wordt ook git in gebruikt   en tools zoals github actions, gitlab Ci, Jenkins.
+
+In dit onderdeel leer je:
+
+* Een inleiding over CI/CD [klik hier voor naar de inleiding te gaan](CI-CD)
+
+
 
 
 
