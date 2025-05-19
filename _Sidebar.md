@@ -1,8 +1,8 @@
 * Welkom
 
 * [🐳 Docker](docker.md)
-  * [📦 Inleiding Docker](docker.md#inleiding-docker)
-  * [⚙️ Installatie-instructies](docker.md#installatie-instructies)
+  * [📦 Inleiding Docker](docker#inleiding-docker)
+  * [⚙️ Installatie-instructies](docker#installatie-instructies)
   * [💻 Basis Commands](docker.md#basis-commands)
   * [🛠️ Dockerfile](docker.md#dockerfile)
   * [🔗 Docker-Compose](docker.md#dockercompose)
