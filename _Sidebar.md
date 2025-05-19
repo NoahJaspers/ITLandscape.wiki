@@ -18,7 +18,7 @@
   * [📥 Installatie via Docker](MongoDB#instalatie-mongodb-via-docker)
   * [📂 Docker Volumes](MongoDB#gebruik-van-docker-volumes)
   * [🔐 Authenticatie](MongoDB#authenticatie-inschakelen-in-mongodb)
-  * [🧭 MongoDB Compass](MongoDB#mongodb-compass)
+  * [🧭 MongoDB Compass](MongoDB#MangoDB-compass)
 
 * [🚀 CI/CD](CI-CD)
   * [📘 Inleiding CI/CD](CI-CD#inleiding-cicd)
