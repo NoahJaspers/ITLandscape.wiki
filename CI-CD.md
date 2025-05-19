@@ -1,3 +1,48 @@
 # 1. Inleiding CI/CD 
+
+<img src="https://github.com/user-attachments/assets/9ce038a5-9812-41ca-abe0-cd4fa4bc13e0">
+
 ## 1.2 Wat is CI/CD 
-CI: contininuoas Intergration. CI zorgt er ook voor dat iedereen zijn code op één plek samenbrengt dat die code direct gecontroleerd wordt. Daardoor weet je meteen of iets werkt of niet, nog voordat andere developers problemen konden veroorzaken. Dit vermijdt die last-minute bug paniek of van die rare issues die pas omhoog komen als de applicatie al gepubliceerd is. Dus elke keer dat je pusht, wordt er automatisch een build gestart en draaien er test zoals unit testen of integratietests. Unit test checken kleine stukje code, bijvoorbeeld een functie of methode en kijken precies doet wat je verwacht. Intergratietests gaan al een stap verder. Die kijken of verschillende onderdelen van je applicatie goed samenwerken 
+
+## CI: Continuous Integration
+CI zorgt ervoor dat iedereen zijn code op één plek samenbrengt, en dat die code direct gecontroleerd wordt. Daardoor weet je meteen of iets werkt of niet, nog voordat andere developers problemen kunnen veroorzaken. Dit vermijdt die last-minute bugpaniek of van die rare issues die pas omhoog komen als de applicatie al gepubliceerd is.
+
+Dus: elke keer dat je pusht, wordt er automatisch een build gestart en draaien er tests, zoals unit tests of integratietests.
+
+* Unit tests checken kleine stukjes code (bijvoorbeeld een functie of methode) en kijken of die precies doet wat je verwacht.
+
+* Integratietests gaan al een stap verder: die kijken of verschillende onderdelen van je applicatie goed samenwerken.
+
+Bij CI wordt alles dus automatisch nagekeken bij elke wijziging. Dat zorgt voor veel minder verrassingen achteraf en snellere feedback.
+
+Maar dit is nog maar de helft — je hebt ook CD.
+<img src="https://github.com/user-attachments/assets/77a4681c-5042-4fd5-9f6b-36f6e86d48ac">
+
+## CD: Continuous Delivery of Continuous Deployment
+Afhankelijk van hoe je te werk gaat, betekent CD ofwel Continuous Delivery of Continuous Deployment.
+
+Met Continuous Delivery zorg je ervoor dat je applicatie altijd in een staat is waarin hij gedeployed kan worden: volledig getest en klaar voor productie. Develpors kunnen met een druk op de knop een nieuwe versie krijgen.
+
+Bij Continuous Deployment gebeurt de release dan ook echt automatisch na een succelvolle tets. Niks manueel meer geen 'Wie gaat het vandaag deplyen' dus het is gewoon push -> test -> deploy -> done.
+
+Maar CI/CD maakt het hele proces super makkelijk
+* Minder bugs
+* Snellere release 
+* Minders stress voor iedereen 
+Het gaat nu eigenlijk zoals een lopende band die slechte code eruit haalt en betere erin steekt voor deploymend.
+<img src="https://github.com/user-attachments/assets/ece8b6ef-d9dd-4975-964a-f674c1a98389">
+
+Maar nu de vraag hoe was het voor CI/CD is het nu dan toch zoveel beter?
+Het antwoord is ja, voor CI/CD waren er echt verschillende teams je had de develpors , het testteam , het deploy team.
+
+Je had echt aparte silo's:
+* Developers schreven hun code gooiden dan op een bepaald moment over de muur zogezegd... 
+* Het testteam moest dan alles zelf testen. Als ze bugs vonden, gooiden ze het netjes terug over de muur richting de developers — en zo begon het PingPong-gedoe.
+* Na talloze e-mails + bug reports en fixes die soms meer kapotmaakten dan oplosten, werd de code toch eindelijk goedgekeurd.
+* Vervolgens ging het naar het Deploy-team, die het in productie moesten zetten. Dat waren ook veel manuele stappen voor het allemaal live te krijgen.
+
+Dus conclusie:
+* Het was traag
+* Veel fouten 
+* super frustrerend voor iedereen
+<img src="https://github.com/user-attachments/assets/0b58b838-383c-42a3-999b-34f836e6f1ce">
