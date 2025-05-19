@@ -1,4 +1,4 @@
-* [🏠 Welkom](IT-Landscape-Welkom)
+* [🏠 Welkom](Home)
 
 * [🐳 Docker](docker)
   * [📦 Inleiding Docker](docker#inleiding-docker)
