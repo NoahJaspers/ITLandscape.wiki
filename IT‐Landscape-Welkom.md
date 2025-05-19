@@ -48,7 +48,7 @@ In dit onderdeel leer je:
 * Hoe beheer je zo een database [Klik hier voor meer te weten over MongoDB compass](MongoDB#MongoDB-compass)
 
 ## CI/CD
-[<img src="https://github.com/user-attachments/assets/fd088a1f-fc53-4bb1-8352-81596a43284b">](CI/CD)
+[<img src="https://github.com/user-attachments/assets/fd088a1f-fc53-4bb1-8352-81596a43284b">](CI-CD)
 Klik op de image voor naar de CI/CD page te gaan
 
 
