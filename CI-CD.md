@@ -46,3 +46,16 @@ Dus conclusie:
 * Veel fouten 
 * super frustrerend voor iedereen
 <img src="https://github.com/user-attachments/assets/0b58b838-383c-42a3-999b-34f836e6f1ce">
+
+
+# Github Actions
+Hier ga ik uitleggen hoe je een CI/CD pipeline aanmaakt met Github Actions. Dit zorgt ervoor dat je code automatisch getest word, zonder dat jij er telkens handmatig naar hoeft te kijken. 
+
+## Wat is Github Actions precies?
+
+Github Actions is een tool binnen github warmee je workflows mee kan maken. EEn workflow is een set van taken die automatische uitgevoerd worden als er iets met je code gebeurt, zoals een push naar je repo (repository) of een pull request. Je kan bijvoorbeeld je code automatisch laten testen of direct laten deployen naar een server.
+
+**Stap 1: Een worflow maken**
+<img src="https://github.com/user-attachments/assets/d48eb5ce-c3e7-49a1-9fd1-6501bb996e12">
+
+* Klik op actions op de menu bar van je repo 
