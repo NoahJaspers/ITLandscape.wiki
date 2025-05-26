@@ -39,7 +39,7 @@ Zorg dat Docker en Docker Compose geïnstalleerd zijn. Nog niet? Check dan eerst
 *    volumes:
       - mongo-data:/data/db
 
-*   mongo-express:
+### *   mongo-express:
     - image: mongo-express
     - container_name: mongo-express
     - restart: always
