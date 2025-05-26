@@ -108,13 +108,13 @@ De volgende instructies zitten er in
 ## DockerCompose
 Dit is een tool waar meerdere containers tegelijk kunnen beheren en opzetten met file en dat is de docker-compose.yml. Je kunt applicaties bouwen met meerdere diensten zoals een database en een backend. Het wordt meestal gebruikt voor te ontwikkelen en testen omdat het proces van het beheren van verschillende containers makkelijker is. Je moet nu ook niet meer via de commands werken zoals docker run, alle services en instellingen zitten al in de docker-compose file. Om deze file te starten doe je het commando docker compose up. Met compose hoef je ook maar één file te maken waarin je alles zet wat je app nodig heeft zoals poorten, netwerken en de image die hij moet starten. Hierdoor is het makkelijker om je project klaar te zetten en andere developers kunnen juist dezelfde docker-compose.yml file gebruiken zonder iets aan te passen. Je kan ook makkelijk containers stoppen met docker compose down, zo is je hele container offline. Docker compose maakt het ook heel makkelijk om moeilijkere apps te testen zonder dat je alle containers zelf moet opstarten of linken.
 
-Een Docker-compose.yml file
+**Een Docker-compose.yml file**
 
 <img src="https://github.com/user-attachments/assets/5a516b77-70d2-4f7c-b19c-617ec710e4ab" >
 
 * image: node:18-alpine: Gebruikt de node.js 18 alpine image 
 
-*command: sh -c "yarn install && yarn run dev": Dit zorgt ervoor dat hij yarn installeert en daarna de ontwikkelomgeving opstart 
+* command: sh -c "yarn install && yarn run dev": Dit zorgt ervoor dat hij yarn installeert en daarna de ontwikkelomgeving opstart 
 
 * Ports 3000:3000: Dit betekent dat het runt op poort 3000 
 
