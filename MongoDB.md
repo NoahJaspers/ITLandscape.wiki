@@ -8,48 +8,26 @@ MongoDB is een database waar je zeer makkelijk en snel je data kan vinden en ops
 
 De database wordt vaak gebruikt voor de snelheid, flexibiliteit en schaalbaarheid, bijvoorbeeld bij webapplicaties waar de gebruikers veel data opslaan of ophalen. Omdat MongoDB super goed werkt met grote hoeveelheden ongestructureerde data, wordt het dus vaak gebruikt bij sociale media apps. Een andere toepassing is tijdelijke data opslaan die snel beschikbaar moet zijn.
 
-# Instalatie MongoDB via Docker
+# Instalatie MongoDB via Docker Compose
 
-**Stap 1. Zorg dat je Docker Desktop hebt geïnstalleerd**
+**Voorbereiding**
 
-Heb je dit nog niet? Ga dan terug naar het begin van de Docker wiki en volg daar de stappen voor de installatie van Docker Desktop.
 
-**Stap 2. Zoek je MongoDB image**
+Zorg dat Docker en Docker Compose geïnstalleerd zijn. Nog niet? Check dan eerst het [Docker installatie-gedeelte](https://github.com/NoahJaspers/ITLandscape/wiki/MongoDB/_edit#).
 
-Je kan veel kant-en-klare MongoDB images vinden via Docker Hub.
-Bijvoorbeeld: https://hub.docker.com/_/mongo
+**Docker Compose bestand (voorbeeld)**
 
-**Stap 3. Download en start de MongoDB container**
+<img src="https://github.com/user-attachments/assets/26ce06e9-fe79-4273-bae7-fe7d0209192e">
 
-Gebruik bijvoorbeeld dit commando om de MongoDB container te downloaden en te starten:
+**Commands**
 
-docker run -d --name mongodb -p 27017:27017 mongo
+<img src="https://github.com/user-attachments/assets/c270db08-79c0-4d55-a965-45cce9bd7080">
+ 
+* Start alles op in de achtergrond:
 
-<img src="https://github.com/user-attachments/assets/8db66506-6832-43dd-94fb-1f9cf05fa697" >
+<img src="https://github.com/user-attachments/assets/0f80d4b0-5b2f-4329-aa4a-b0139ab5c7d7">
 
-* -d: Run in de achtergrond 
-
-* --name mongodb: geeft de container de naam mongodb
-
-* -p 27017:27017: Zet de poort van je localhost op 27017
-
-* mongo: gebruikt de image met naam mongo 
-
-**Stap 4. Container stoppen**
-
-Command: docker stop mongodb
-
-<img src="https://github.com/user-attachments/assets/b5dd419d-2cca-4447-8dec-7d8a7df37a71">
-
-Stopt de actieve MongoDB container.
-
-**Stap 5. Container terug opstarten**
-
-<img src="https://github.com/user-attachments/assets/435b68fc-7421-474b-8c45-a08c5273c645">
-
-**Stap 6. Container verwijderen**
-
-<img src="https://github.com/user-attachments/assets/f781ca21-895f-46a8-be4e-e37a9df2aefc">
+* Stop en verwijder container
 
 # Gebruik van Docker volumes 
 
