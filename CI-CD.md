@@ -56,6 +56,5 @@ Hier ga ik uitleggen hoe je een CI/CD pipeline aanmaakt met Github Actions. Dit 
 Github Actions is een tool binnen github warmee je workflows mee kan maken. EEn workflow is een set van taken die automatische uitgevoerd worden als er iets met je code gebeurt, zoals een push naar je repo (repository) of een pull request. Je kan bijvoorbeeld je code automatisch laten testen of direct laten deployen naar een server.
 
 **Stap 1: Een worflow maken**
-<img src="https://github.com/user-attachments/assets/d48eb5ce-c3e7-49a1-9fd1-6501bb996e12">
 
 * Klik op actions op de menu bar van je repo 
