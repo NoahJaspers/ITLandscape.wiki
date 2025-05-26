@@ -49,41 +49,10 @@ Zorg dat Docker en Docker Compose geïnstalleerd zijn. Nog niet? Check dan eerst
        - "8081:8081"
 > De lokale poort voor deze interface is op localhost: 8081
 
+* volumes:
+ - mongo-data:
 > DE data wordt permanent bewaard in deze file zodat je geen data kwijt speelt
-**Commands**
 
-<img src="https://github.com/user-attachments/assets/c270db08-79c0-4d55-a965-45cce9bd7080">
- 
-* Start alles op in de achtergrond:
-
-<img src="https://github.com/user-attachments/assets/0f80d4b0-5b2f-4329-aa4a-b0139ab5c7d7">
-
-* Stop en verwijder container
-
-# Gebruik van Docker volumes 
-
-**Als je je MongoDB verwijdert zonder je volumes, verlies je al je data. Maar je kan via volumes die data bijhouden en dat doe je zo.**
-
-command: docker volume create mongodbdate
-
-<img src="https://github.com/user-attachments/assets/ec313b9f-b2ea-4af5-abe7-982de13f07ef">
-
-Hier zie je hoe je een volume aanmaakt met de naam mongodbdata
-
-**Alle data die de MongoDB krijgt wordt opgeslagen in de map /data/db**
-
-Command: docker run -d --name mongodb -p 27017:27017 -v mongodbdata:/data/db mongo
-<img src="https://github.com/user-attachments/assets/03eccf4c-0913-4335-9f8a-ece54b0c469d">
-
-* /data/db is de folder waar nu alles word in opgeslagen
-
-# Authenticatie inschakelen in MongoDB
-
-Voor een login te maken op je container moet je wel de oude container stoppen, verwijderen en een nieuwe aanmaken met dit commando: **docker run -d --name mongodb-secure -p 27017:27017 -e MONGO_INITDB_ROOT_USERNAME=user-e MONGO_INITDB_ROOT_PASSWORD=password mongo**
-
-<img src="https://github.com/user-attachments/assets/f35ab116-9531-4744-b0bd-4fe964ed80dc">
-
-* Je moet dan wel de user en password veranderen hoe dat jij het wilt
 
 # MangoDB compass 
 
