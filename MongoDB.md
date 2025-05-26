@@ -50,7 +50,7 @@ Zorg dat Docker en Docker Compose geïnstalleerd zijn. Nog niet? Check dan eerst
 > De lokale poort voor deze interface is op localhost: 8081
 
 * volumes:
- - mongo-data:
+     - mongo-data:
 > DE data wordt permanent bewaard in deze file zodat je geen data kwijt speelt
 
 
