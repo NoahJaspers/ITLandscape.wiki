@@ -74,3 +74,9 @@ Github Actions is een tool binnen github warmee je workflows mee kan maken. EEn 
  
 Dit is de default docker-image.yml file. Maar voor elke keer dat je een push doet in je code wil je dat je automatisch een docker image aanmaakt en die in een package steekt in je github repository.
 
+**Stap 4: Volg de staps of maak je eigen file aan zoals ik**
+
+<img src="https://github.com/user-attachments/assets/367f1e2a-428a-49e9-aade-8ac288c2325d">
+
+
+
