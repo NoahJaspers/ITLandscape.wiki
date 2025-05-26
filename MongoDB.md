@@ -32,17 +32,17 @@ Zorg dat Docker en Docker Compose geïnstalleerd zijn. Nog niet? Check dan eerst
 > De lokale poort waar je kan verbinden
 
 * environment:
-     - MONGO_INITDB_ROOT_USERNAME: root
-     - MONGO_INITDB_ROOT_PASSWORD: example
+              - MONGO_INITDB_ROOT_USERNAME: root
+              - MONGO_INITDB_ROOT_PASSWORD: example
 > Hier stel je de authenticatie voor je database
 
 *    volumes:
       - mongo-data:/data/db
 
 ###   mongo-express:
-    - image: mongo-express
-    - container_name: mongo-express
-    - restart: always
+      - image: mongo-express
+      - container_name: mongo-express
+      - restart: always
 > Mongo Express service: Dit is een eenvoudige webinteface waarmee je MongoDB via je browser kunt beheren
 
 * Poort:
