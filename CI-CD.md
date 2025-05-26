@@ -60,3 +60,4 @@ Github Actions is een tool binnen github warmee je workflows mee kan maken. EEn 
 <img src="https://github.com/user-attachments/assets/90ba15e0-4bcc-425f-9980-3f56fd5c07d3">
 
 * Daar vind je een tab met docker image
+<img src="https://github.com/user-attachments/assets/0926ead1-b8c8-4b0b-b6e4-e3944c72094a">
