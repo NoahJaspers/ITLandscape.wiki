@@ -57,7 +57,11 @@ Github Actions is een tool binnen github warmee je workflows mee kan maken. EEn 
 
 **Stap 1: Een worflow maken**
 * Klik op actions op de menu bar van je repo 
+
 <img src="https://github.com/user-attachments/assets/db7aeb65-4be1-4e1b-a9ab-76719264e8e3">
+
 **Stap 2: Docker image aanmaken**
+
 * Daar vind je een tab met docker image
+
 <img src="https://github.com/user-attachments/assets/0926ead1-b8c8-4b0b-b6e4-e3944c72094a">
