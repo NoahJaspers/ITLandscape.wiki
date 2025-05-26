@@ -78,5 +78,33 @@ Dit is de default docker-image.yml file. Maar voor elke keer dat je een push doe
 
 <img src="https://github.com/user-attachments/assets/367f1e2a-428a-49e9-aade-8ac288c2325d">
 
+*  branches:
+   - main
+> Dit betekent dat elke keer je pusht gaat er een workflow runnen
 
+* build-and-push:
+   - runs-on: ubuntu-latest
+> De job draait op een virtuele machine met ubuntu
 
+*  name: Checkout repository
+        - uses: actions/checkout@v3
+> Haalt je volledige repository op zodat de workflow ermee kan werken 
+
+*  name: Log in to GitHub Container Registry
+     - uses: docker/login-action@v2
+     - registry: ghcr.io
+         - username: ${{ github.actor }}
+         - password: ${{ secrets.GITHUB_TOKEN }}
+> GITHUB_Token wordt automatische gegenereerd door github en heeft toegang om naar je eigen repo's te pushen
+> github.actor is de gebruiker die de actie heeft getriggerd
+
+*   - name: Build Docker image
+         - OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+         - docker build -t ghcr.io/$OWNER/itlandscape:latest -f WorldClocks/Dockerfile WorldClocks/
+> Owner wordt automatisch de github-gebruiker in lowercase
+> WorldClocks/ is de contextmap, dus daar moet je Dockerfile zich op baseren.
+
+* - name: Push Docker image
+  - OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+  - docker push ghcr.io/$OWNER/itlandscape:latest
+> Pusht de image naar je repo package's
