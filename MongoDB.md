@@ -13,7 +13,7 @@ De database wordt vaak gebruikt voor de snelheid, flexibiliteit en schaalbaarhei
 **Voorbereiding**
 
 
-Zorg dat Docker en Docker Compose geïnstalleerd zijn. Nog niet? Check dan eerst het [Docker installatie-gedeelte](https://github.com/NoahJaspers/ITLandscape/wiki/MongoDB/_edit#).
+Zorg dat Docker en Docker Compose geïnstalleerd zijn. Nog niet? Check dan eerst het [Docker installatie-gedeelte](docker).
 
 **Docker Compose bestand (voorbeeld)**
 
