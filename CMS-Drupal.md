@@ -8,7 +8,7 @@ Er zijn veel populaire websites die door Drupal zijn gemaakt, zoals [www.nasa.go
 
 **1.** Stap 1 
 
-*Voor de eerste keer drupal te gebruiken type je in de opdrachtpronpt "docker pull drupal" voor de image van drupal te halen 
+* Voor de eerste keer drupal te gebruiken type je in de opdrachtpronpt "docker pull drupal" voor de image van drupal te halen 
 
 <img src=" https://github.com/user-attachments/assets/908b9f0a-03d4-4edd-9a44-13718c018ed1" >
 
