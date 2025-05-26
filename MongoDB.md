@@ -19,6 +19,37 @@ Zorg dat Docker en Docker Compose geïnstalleerd zijn. Nog niet? Check dan eerst
 
 <img src="https://github.com/user-attachments/assets/26ce06e9-fe79-4273-bae7-fe7d0209192e">
 
+* Mongo: image: mongo:latest 
+> Haalt de nieuwste versie van MongoDB op vanuit Docker Hub
+
+* container_name: mongodb
+> Naam van de container
+
+* restart: always
+> Herstart de container automatisch als de container crasht of de computer herstart
+
+* ports:- "27017:27017"
+> De lokale poort waar je kan verbinden
+
+*environment:
+     - MONGO_INITDB_ROOT_USERNAME: root
+     - MONGO_INITDB_ROOT_PASSWORD: example
+> Hier stel je de authenticatie voor je database
+
+*    volumes:
+      - mongo-data:/data/db
+
+*   mongo-express:
+    - image: mongo-express
+    - container_name: mongo-express
+    - restart: always
+> Mongo Express service: Dit is een eenvoudige webinteface waarmee je MongoDB via je browser kunt beheren
+
+* Poort:
+       - "8081:8081"
+> De lokale poort voor deze interface is op localhost: 8081
+
+> DE data wordt permanent bewaard in deze file zodat je geen data kwijt speelt
 **Commands**
 
 <img src="https://github.com/user-attachments/assets/c270db08-79c0-4d55-a965-45cce9bd7080">
