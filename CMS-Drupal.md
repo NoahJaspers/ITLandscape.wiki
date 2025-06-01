@@ -6,55 +6,106 @@ Belangrijke concepten van Drupal zijn dat ze PHP gebruiken, voor de database ook
 Er zijn veel populaire websites die door Drupal zijn gemaakt, zoals [www.nasa.gov](https://www.nasa.gov/), [The White House](https://www.whitehouse.gov/) en [Harvard University](https://www.harvard.edu/). De editors van Drupal heb je er wel veel van: WYSIWYG (What You See Is What You Get), Admin Interface (Back-end Editor), Layout Builder, Plain Text Editor. Daarnaast is Drupal ook open source en heeft het een krachtig systeem voor gebruikersbeheer, wat ideaal kan zijn voor complexe websites waar je verschillende rollen en rechten kunt instellen. Je kunt dus bepalen wie toegang heeft tot verschillende functionaliteiten. Drupal biedt ook API's aan die je kunt gebruiken voor je website. Als laatste is de community van Drupal heel actief, dus als je iets niet snapt of bij iets vastzit, moet je het maar even opzoeken en krijg je genoeg pagina's met hulp van andere mensen die ook met Drupal bezig zijn.
 ## Opstart instructies voor Drupal op docker 
 
-**1.** Stap 1 
+### Waarom Drupal?
+* GebruiksVriendelijk, maar ook diepgaand- ideaal als je wil doorgroeien.
+* Mooie, cleane user interface.
+* Wordt vaak gebruikt  voor grotere website zo wist ik zeker dat drupal mijn cv kan runnen :). 
 
-* Voor de eerste keer drupal te gebruiken type je in de opdrachtpronpt "docker pull drupal" voor de image van drupal te halen 
+### Belangrijke concepten:
+* Taal: Drupal is in PHP gemaakt.
+* Database: Drapal werkt met MySQL of MariaDB.
+* Editors: Meerdere WYSIWYG(zoals Word), Layout Builder, Admin Interface, Plain Text Editor.
+* Open Source: Iedereen kan de code bekijken verbeteren en uitbreiden.
+* Gebruikersbeheer: Rollen en rechten per type gebruiker
+* API's: Drupal biedt REST API’s aan – handig voor koppelingen met andere tools
+* Community: Heel actief, voor elk probleem bestaat er wel een oplossing
 
-<img src=" https://github.com/user-attachments/assets/908b9f0a-03d4-4edd-9a44-13718c018ed1" >
-
-**2.** Stap 2
-
-Daarna maak je een nieuwe folder zoals dit 
-
-<img src="https://github.com/user-attachments/assets/ce314d90-d5fb-4458-93b9-e6de8218a075" >
-
-**3.** Stap 3
-
+**Stap 1.**
 Open de je Visual studio code en maak een docker-compose.yml file zoals dit 
 
-<img src="https://github.com/user-attachments/assets/901b4d48-824f-4498-a0b1-7a4590b514be" >Maar hier een beetje mmeer uitleg over 
+<img src="https://github.com/user-attachments/assets/901b4d48-824f-4498-a0b1-7a4590b514be" >
+Maar hier een beetje meer uitleg over 
+- **Image:** `drupal:9`  
+  Draait een Drupal 9 website.
 
-* image: drupal:9:  Dit is een drupal image
+- **Poorten:**  
+  `"8080:80"` → Je kan in je browser naar `localhost:8080` om Drupal te bezoeken.
 
-* Port 8080:80 : nu staat die actief op poort 8080 van je localhost 
+- **Volumes:**  
+  `drupal-data:/var/www/html` → Bewaart de Drupal bestanden buiten de container.
 
-* Volumes: dat alle data naar daar word geschreven
+- **Omgevingsvariabelen:**  
+  - `MYSQL_PASSWORD=secret`  
+  - `MYSQL_DATABASE=drupal`  
+  - `MYSQL_USER=root`  
+  - `MYSQL_HOST=db` (verwijst naar de database service)
 
-* environment: variable voor je sql server zoals wachtwoord en username
+- **Netwerk:**  
+  Verbonden met `drupal-network` om communicatie met de database mogelijk te maken.
 
-* Networks: zo kan hij babbelen met de database 
+### Database (db)
 
-En dit is juist hetzelfde voor de db(mysal)
+- **Image:** `mysql:5.7`  
+  Draait een MySQL database.
 
-**4.** Stap 4
+- **Omgevingsvariabelen:**  
+  - `MYSQL_ROOT_PASSWORD=secret`  
+  - `MYSQL_DATABASE=drupal` (maakt automatisch de database aan)
+
+- **Volumes:**  
+  `db-data:/var/lib/mysql` → Bewaart de database data buiten de container.
+
+- **Netwerk:**  
+  Ook verbonden met `drupal-network`.
+
+## Volumes
+
+- `drupal-data` → Bewaart Drupal websitebestanden permanent.  
+- `db-data` → Bewaart MySQL database data permanent.
+
+## Networks
+
+- `drupal-network` → Virtueel netwerk voor veilige communicatie tussen `web` en `db`.
+
+En dit is juist hetzelfde voor de db(mysql)
+
+**Stap 2. Start je containers**
 
 Gebruik dan de command docker-compose up -d
 
 <img src="https://github.com/user-attachments/assets/ae7ee7ad-4d2f-4987-a663-8ad2ef0dddb8" >
 
-**5.** Stap 5
 
-Surf naar localhost:<de poort die je hebt ingetypt> en dan vul je daar de gegevens noraaml zoals dit
+
+## CV maken 
+
+Nu gaan we een eigen mini-website maken: een online vesie van je cv
+
+**Stap 1. Inloggen**
+Surf naar localhost:<de poort die je hebt ingetypt> en dan vul je daar de gegevens normaal zoals dit
 
 <img src="https://github.com/user-attachments/assets/2c9e39da-c639-4cc1-88eb-105402723484" >
 
-## Cv maken
+**Stap 2 Nieuwe pagina aanmaken**
+1. Ga naar content> Add context > Basic page
+2. Titel:bijv. "CV van <jou naam> bij mij is dat cv Noah
+3. In het veld Body schrijf je:
+ * Wie je bent
+ * Studies
+ * Werkervaring
+ * Skills 
+ * Contact
 
-Als alles is gelukt zou je normaal op de drupal pagina zijn en kan je inhoud schrijven 
+**Stap 3. Styling**
+* Voeg een afbeelding toe bv: je profielfoto
+* Gebruik headings voor overzicht
+* Bulletpoints voor tools/skills
 
-<img src="https://github.com/user-attachments/assets/a40df645-742f-425c-a7fb-fb64f0335991" >
+**Stap 4. publiceer**
+Klik op Save and publish.
 
+<img src="https://github.com/user-attachments/assets/6a77a4e3-89e0-46bd-a5d4-9946a90ca6e0">
 
- 
+ EN dan krijg je zoeits te zien 
 
 
