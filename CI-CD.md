@@ -50,7 +50,7 @@ Dus conclusie:
 <img src="https://github.com/user-attachments/assets/0b58b838-383c-42a3-999b-34f836e6f1ce">
 
 
-# GitHub Actions – CI/CD Pipeline bouwen
+## GitHub Actions – CI/CD Pipeline bouwen
 
 Hier leg ik uit hoe je een CI/CD pipeline opzet met **GitHub Actions**.  
 Zo wordt je code automatisch getest en gedeployed zonder dat je er telkens manueel op moet zitten loeren. Lekker handig.
