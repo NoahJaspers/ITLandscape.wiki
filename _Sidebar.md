@@ -25,3 +25,6 @@
   * [🎯 Voordelen](CI-CD#voordelen)
   * [🤖 CI: Continuous Integration](CI-CD#ci-continuous-integration)
   * [🚚 CD: Continuous Delivery of Continuous Deployment](CI-CD#cd-continuous-delivery-of-continuous-deployment)
+  * [🤖 GitHub Actions – pipeline aanmaken](CI-CD#github-actions--cicd-pipeline-bouwen)
+
+
