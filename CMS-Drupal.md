@@ -103,9 +103,9 @@ Surf naar localhost:<de poort die je hebt ingetypt> en dan vul je daar de gegeve
 
 **Stap 4. publiceer**
 Klik op Save and publish.
-
+En dan krijg je zoiets te zien 
 <img src="https://github.com/user-attachments/assets/6a77a4e3-89e0-46bd-a5d4-9946a90ca6e0">
 
- EN dan krijg je zoeits te zien 
+
 
 
