@@ -57,7 +57,8 @@ In dit onderdeel leer je:
 
 * Een inleiding over CI/CD [klik hier voor naar de inleiding te gaan](CI-CD#Inleiding-CI/CD)
 * Voordelen van CI/CD [Klik hier voor naar de voordelen te gaan](CI-CD#voordelen)
-* Hoe maak je een CI/CD pipeline met Github Actions [klik hier hoe je een pipieline aanmaakt](CI-CD##GitHub-Actions-CI/CD-Pipeline-bouwen)
+[klik hier hoe je een pipeline aanmaakt](CI-CD#github-actions--cicd-pipeline-bouwen)
+
 
 
 
