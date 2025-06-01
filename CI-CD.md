@@ -133,7 +133,7 @@ Geen stress als je workflow niet lukt. GitHub Actions houdt namelijk een logboek
 2. Zoek de mislukte workflow-run (die met het rode kruisje).  
 3. Klik erop en scroll door de logs van elke job en stap.  
 4. Check de foutmeldingen om te begrijpen wat er fout ging.  
-5. Fix het probleem, push je code opnieuw, en hoppa, nieuwe run!  
+5. Fix het probleem, push je code opnieuw, en nu een foutloze workflow starten. 
 
 Zo weet je direct wat er mis is met de workflow. Dis is heel handig als je in de avond een workflow wilt maken en direct de error wilt vinden.
 Ik spreek uitervaring ;).
